@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: "Pérez Eugenio"
+    given-names: "Erick Francisco"
+    orcid: "https://orcid.org/0009-0006-3228-4847"
+title: "Law from Bit: An Informational Framework for Fundamental Physics"
+version: 1.0.0
+date-released: 2026-02-03
+url: "https://github.com/KaelionProject/law-from-bit"
+license: CC-BY-4.0
+type: article
+keywords:
+  - information geometry
+  - constructor theory
+  - golden ratio
+  - fundamental physics
+  - informational framework
+abstract: >-
+  We present the Law from Bit framework, extending Wheeler's "It from Bit"
+  principle to propose that not only matter but physical laws themselves
+  emerge from informational self-organization. The central equation
+  α + λ + 1/2 = 0 relates local and non-local information densities,
+  with the 1/2 derived from the exact identity sinh(ln φ) = 1/2.
